@@ -77,7 +77,7 @@ If the purpose is to *override* Quarkdown's default style, then the suggested ap
 
 This function takes a [dictionary](Dictionary.md) of strings, where each item is a `--qd-*` CSS property and value pair.
 
-> **Why is this preferred over `.css`?**  
+> **Why is this preferred over `.css`?**
 >
 > Quarkdown's themes use properties for more granular control and easier overrides.
 > For instance, the same property may be applied differently depending on the document type.
@@ -93,5 +93,5 @@ This function takes a [dictionary](Dictionary.md) of strings, where each item is
   - block-margin: 12px
 ```
 
-A complete list of available properties can be found in the [global theme](https://github.com/iamgio/quarkdown/blob/main/quarkdown-html/src/main/resources/render/theme/global.scss).  
+A complete list of available properties can be found in the [global theme](https://github.com/iamgio/quarkdown/blob/main/quarkdown-html/src/main/resources/render/theme/global.scss).
 Unknown properties are safely ignored.
